@@ -7026,9 +7026,9 @@
      "name": "ackBy",
      "kind": "champ",
      "signature": "ackBy",
-     "type": "String",
+     "type": "Array",
      "readonly": true,
-     "description": "Nom de l'utilisateur qui a acquitté l'évènement, ou `null` s'il n'est pas acquitté.",
+     "description": "Acquittements de l'évènement : liste de `{ name, date }` (nom de l'utilisateur, ou `null` s'il est inconnu, et date brute de l'acquittement). Liste vide si l'évènement n'est pas acquitté.",
      "params": [],
      "label": null
     },
@@ -28113,6 +28113,7 @@
       "date",
       "nod",
       "site",
+      "eventClass",
       "state",
       "todo",
       "ackBy"
