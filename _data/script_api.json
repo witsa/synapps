@@ -10307,6 +10307,15 @@
      ]
     },
     {
+     "name": "getPerformanceRateInfos",
+     "kind": "méthode",
+     "signature": "getPerformanceRateInfos()",
+     "type": "Promise<Object>",
+     "readonly": false,
+     "description": "Charge le dernier Taux de Performance calculé par le REDY.",
+     "params": []
+    },
+    {
      "name": "getReflect",
      "kind": "méthode",
      "signature": "getReflect(path)",
@@ -21309,6 +21318,51 @@
     }
    ],
    "fields": [],
+   "methods": [],
+   "events": [],
+   "lineage": []
+  },
+  "redy/performance-rate": {
+   "type": "redy/performance-rate",
+   "name": "Taux de Performance",
+   "family": "redy-apps",
+   "note_types": [
+    "redy/performance-rate"
+   ],
+   "properties": [
+    {
+     "name": "showDate",
+     "label": "Afficher la date du dernier calcul",
+     "description": "Affiche la date du dernier calcul sous la jauge.",
+     "section": "specifics",
+     "values": null,
+     "type": "boolean",
+     "default": "false",
+     "modifier": "Gabarit de l'acteur",
+     "inheritable": false,
+     "jokerable": false
+    }
+   ],
+   "fields": [
+    {
+     "name": "percentage",
+     "kind": "champ",
+     "signature": "percentage",
+     "type": "Number ou null",
+     "readonly": true,
+     "description": "Taux de performance affiché, en pourcentage borné entre 0 et 100 et arrondi, `null` sans taux exploitable (jamais calculé, requête en échec…).",
+     "params": []
+    },
+    {
+     "name": "performanceDate",
+     "kind": "champ",
+     "signature": "performanceDate",
+     "type": "String ou null",
+     "readonly": true,
+     "description": "Date du dernier calcul du taux, telle que renvoyée par le REDY, `null` sans calcul.",
+     "params": []
+    }
+   ],
    "methods": [],
    "events": [],
    "lineage": []
