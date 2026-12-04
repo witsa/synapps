@@ -15,7 +15,7 @@ Runtime **2.9.3**
 
 L'acteur Compteur d'énergie représente un compteur d'énergie thermique, qui mesure l'énergie consommée ou produite par un circuit. Il peut être utilisé comme simple élément graphique ou, s'il est communicant, afficher son état de fonctionnement grâce à un indicateur LED.
 
-![Synapps](../../../../synapps-studio-releases/notes/assets/1.8/energy.gif)
+![Synapps](../../../../synapps-studio-releases/notes/assets/1.9/energy.gif)
 
 Voici les différents états du compteur d'énergie communicant :
 

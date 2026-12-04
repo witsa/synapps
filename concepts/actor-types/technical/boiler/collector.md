@@ -15,7 +15,7 @@ Runtime **2.9.3**
 
 L'acteur Collecteur représente un collecteur hydraulique, c'est-à-dire une nourrice qui distribue le fluide vers plusieurs circuits.
 
-![Synapps](../../../../synapps-studio-releases/notes/assets/1.8/collector.gif)
+![Synapps](../../../../synapps-studio-releases/notes/assets/1.9/collector.gif)
 
 ## Propriétés spécifiques
 

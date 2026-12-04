@@ -15,7 +15,7 @@ Runtime **2.9.3**
 
 L'acteur Compteur volumétrique représente un compteur volumétrique, qui mesure le volume de fluide circulant dans un circuit. Il peut être utilisé comme simple élément graphique ou, s'il est communicant, afficher son état de fonctionnement grâce à un indicateur LED.
 
-![Synapps](../../../../synapps-studio-releases/notes/assets/1.8/volume.gif)
+![Synapps](../../../../synapps-studio-releases/notes/assets/1.9/volume.gif)
 
 Voici les différents états du compteur volumétrique communicant :
 
