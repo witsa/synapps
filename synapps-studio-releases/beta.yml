@@ -1,8 +1,8 @@
-version: 1.8.1-beta.202610261800
+version: 1.8.1
 files:
-  - url: https://github.com/witsa/synapps/releases/download/1.8.1-beta/synapps-studio-setup-1.8.1-beta.202610261800.exe
-    sha512: PFsNc28oPHzhsrjMFzRWwB+Eq8vBX4MVa+cHoQB/GzrWp+9uiQiz/+pZ7v0AtMFoqmTdD61U+Yr68aCVhEpMxA==
-    size: 117913181
-path: https://github.com/witsa/synapps/releases/download/1.8.1-beta/synapps-studio-setup-1.8.1-beta.202610261800.exe
-sha512: PFsNc28oPHzhsrjMFzRWwB+Eq8vBX4MVa+cHoQB/GzrWp+9uiQiz/+pZ7v0AtMFoqmTdD61U+Yr68aCVhEpMxA==
-releaseDate: '2026-10-26T17:29:53.608Z'
+  - url: https://github.com/witsa/synapps/releases/download/1.8.1/synapps-studio-setup-1.8.1.exe
+    sha512: YiIJGrGYL428WXhqmfDA7yfv26PNRJtPXqc6bzpGH8RYcX76czmX4a6hZ56n2974Km2yusjt+DpMPzlmqROsmQ==
+    size: 117937538
+path: https://github.com/witsa/synapps/releases/download/1.8.1/synapps-studio-setup-1.8.1.exe
+sha512: YiIJGrGYL428WXhqmfDA7yfv26PNRJtPXqc6bzpGH8RYcX76czmX4a6hZ56n2974Km2yusjt+DpMPzlmqROsmQ==
+releaseDate: '2026-12-04T13:53:18.765Z'
