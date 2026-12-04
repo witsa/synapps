@@ -1,3 +1,8 @@
+- version: '1.8.1'
+  date: 04/12/2026
+  channel: stable
+  notes: ./notes/
+
 - version: '1.8.0'
   date: 14/10/2026
   channel: stable
