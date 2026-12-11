@@ -27575,7 +27575,7 @@
     {
      "name": "fieldName",
      "label": "Champ",
-     "description": "Nom du champ qui sera récupéré et placé dans le champ `data`.\n\nIl sera pris en priorité même si le `path` contient un champ.\nChamps disponibles : voir [Variable WOS](https://witsa.github.io/synapps/concepts/data-models/redy/wos-variable.html).",
+     "description": "Nom du champ qui sera récupéré et placé dans le champ `data`.\n\nIl sera pris en priorité même si le `path` contient un champ.\nChamps disponibles : voir [Variable WOS](https://witsa.github.io/synapps/concepts/data-models/redy/wos-variable.html).\nAvec `children`, `data` reçoit le tableau des variables WOS enfants directes, rechargées à chaque requête : voir\n[Enfants](https://witsa.github.io/synapps/concepts/data-models/redy/wos-variable.html#children).",
      "section": "specifics",
      "values": [
       "",
@@ -27859,7 +27859,7 @@
     {
      "name": "fieldName",
      "label": "Champ",
-     "description": "Nom du champ qui sera récupéré et placé dans le champ `data`.\n\nIl sera pris en priorité même si le `path` contient un champ.\nChamps disponibles : voir [Variable WOS](https://witsa.github.io/synapps/concepts/data-models/redy/wos-variable.html).",
+     "description": "Nom du champ qui sera récupéré et placé dans le champ `data`.\n\nIl sera pris en priorité même si le `path` contient un champ.\nChamps disponibles : voir [Variable WOS](https://witsa.github.io/synapps/concepts/data-models/redy/wos-variable.html).\nAvec `children`, `data` reçoit le tableau des variables WOS enfants directes, rechargées à chaque requête : voir\n[Enfants](https://witsa.github.io/synapps/concepts/data-models/redy/wos-variable.html#children).",
      "section": "specifics",
      "values": [
       "",
@@ -28126,7 +28126,7 @@
     {
      "name": "fieldName",
      "label": "Champ",
-     "description": "Nom du champ de la variable qui sera récupéré et placé dans le champ `data`.\n\nIl sera pris en priorité même si le `relativePath` contient un champ.\nChamps disponibles : voir [Variable WOS](https://witsa.github.io/synapps/concepts/data-models/redy/wos-variable.html).",
+     "description": "Nom du champ de la variable qui sera récupéré et placé dans le champ `data`.\n\nIl sera pris en priorité même si le `relativePath` contient un champ.\nChamps disponibles : voir [Variable WOS](https://witsa.github.io/synapps/concepts/data-models/redy/wos-variable.html).\nAvec `children`, `data` reçoit le tableau des variables WOS enfants directes, rechargées à chaque requête : voir\n[Enfants](https://witsa.github.io/synapps/concepts/data-models/redy/wos-variable.html#children).",
      "section": "specifics",
      "values": [
       "",
