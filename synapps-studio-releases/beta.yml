@@ -1,8 +1,8 @@
-version: 1.8.1
+version: 1.8.2
 files:
-  - url: https://github.com/witsa/synapps/releases/download/1.8.1/synapps-studio-setup-1.8.1.exe
-    sha512: YiIJGrGYL428WXhqmfDA7yfv26PNRJtPXqc6bzpGH8RYcX76czmX4a6hZ56n2974Km2yusjt+DpMPzlmqROsmQ==
-    size: 117937538
-path: https://github.com/witsa/synapps/releases/download/1.8.1/synapps-studio-setup-1.8.1.exe
-sha512: YiIJGrGYL428WXhqmfDA7yfv26PNRJtPXqc6bzpGH8RYcX76czmX4a6hZ56n2974Km2yusjt+DpMPzlmqROsmQ==
-releaseDate: '2026-12-04T13:53:18.765Z'
+  - url: https://github.com/witsa/synapps/releases/download/1.8.2/synapps-studio-setup-1.8.2.exe
+    sha512: Nx9WpW6BN9gZ03FSqfcNyRcgImyoB9C1uiqgVNHpK9YN6ZMqDfyN7IljxI/HFpQD8IN4ZE5tR0tS1s9Vu8VtIQ==
+    size: 118070934
+path: https://github.com/witsa/synapps/releases/download/1.8.2/synapps-studio-setup-1.8.2.exe
+sha512: Nx9WpW6BN9gZ03FSqfcNyRcgImyoB9C1uiqgVNHpK9YN6ZMqDfyN7IljxI/HFpQD8IN4ZE5tR0tS1s9Vu8VtIQ==
+releaseDate: '2026-12-14T16:07:42.396Z'
